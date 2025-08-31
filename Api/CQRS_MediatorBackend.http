@@ -1,0 +1,6 @@
+@CQRS_MediatorBackend_HostAddress = http://localhost:5177
+
+GET {{CQRS_MediatorBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
